@@ -1,5 +1,4 @@
 package RevisionWork.Arrays.Sorting;
-
 public class Ques31_8 {
     public static void main(String[] args) {
         int[] arr={4,2,1,5,6,7};
@@ -76,7 +75,6 @@ public class Ques31_8 {
         int[] res = new int[nums.length];
         int left = 0;               // for evens
         int right = nums.length - 1; // for odds
-
         for (int num : nums) {
             if (num % 2 == 0) {
                 res[left++] = num;   // put evens at start
